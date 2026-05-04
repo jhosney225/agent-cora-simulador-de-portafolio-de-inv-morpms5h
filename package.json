@@ -1,0 +1,6 @@
+{
+  "name": "agent-cora-simulador-de-portafolio-de-inv-morpms5h",
+  "version": "1.0.0",
+  "description": "Proyecto de Cora [Gen19]: simulador de portafolio de inversiones con graficas",
+  "main": "index.js"
+}
